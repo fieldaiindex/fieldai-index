@@ -1,0 +1,86 @@
+# FieldAI Index
+
+> Independent, dated directory and normalized cost calculator for AI software used by home-services and field-service trades — HVAC, plumbing, electrical, roofing, pest control, landscaping and cleaning contractors. 17 tools are tracked as of the 2026-12-24 snapshot (KST): 11 have public pricing and 6 are quote-only or unpublished. Every published price carries the date its vendor page was checked and a link to the source; quote-only tools are never given an estimated price.
+
+- Home: https://fieldaiindex.github.io/fieldai-index/
+- Sitemap: https://fieldaiindex.github.io/fieldai-index/sitemap.xml
+- Snapshot date: 2026-12-24 (KST). Per-tool price-checked dates are listed below.
+- All prices are USD, before tax, as advertised on the vendor's public page at the price-checked date. Prices change often — confirm on the vendor's site before buying.
+- Affiliate disclosure: FieldAI Index is reader-supported. Some outbound vendor links are affiliate/sponsored links, and clearly-labeled Featured/Sponsored placements are sold. Compensation never changes price data, calculator totals or calculator order. Paid placements are capped (up to 3 Featured per category, 1 Category Sponsor).
+
+## What the site covers
+
+- Four categories: FSM + AI (4 tools), AI Receptionist (9), Hybrid Front Office (1), Messaging & Reviews (3).
+- Starting price = lowest advertised monthly price, using the annual-billing monthly equivalent where offered (the annual option is noted).
+- A normalized 100-call cost calculator: monthly calls × average call duration (default 100 calls × 3 min = 300 minutes, monthly billing) puts per-minute, per-call, per-conversation, per-unique-customer and per-seat pricing on one basis. Only tools with published pricing are ranked.
+- Affiliate / partner program status is recorded per tool: Confirmed (11), Listed · rate unpublished (1: Sameday AI), Third-party reported (1: Dialzara), Marketplace certification (1: ServiceTitan), None found (3: Reception.ai, Avoca, Workiz).
+
+## The 17 tools and starting prices (snapshot 2026-12-24)
+
+### FSM + AI (4)
+
+- [Jobber](https://www.getjobber.com) — Field-service management + AI Receptionist (24/7 call/text booking) + Jobber AI Chat/Copilot. From $29/mo (annual) · $49 monthly. Core $29/mo annual ($49 monthly, 1 user); Connect $99/mo annual ($139 monthly, 1 user); Grow $149/mo annual ($199 monthly); Plus $399/mo annual ($499 monthly, 5 users); extra user $29/mo; AI Receptionist add-on $99/mo (100 conversations, then $0.79 each; unlimited on Plus). Price checked 2026-12-16. Affiliate: Confirmed — Jobber Partner Program, 20% of subscription fees for first 12 months.
+- [Housecall Pro](https://www.housecallpro.com) — FSM + AI Team (CSR AI chat included; CSR AI 24/7 call answering is a paid add-on, price not published). From $59/mo (annual) · $79 monthly. Basic $59/mo annual ($79 monthly, 1 user); Essentials $149/mo annual ($189 monthly, 5 users); Max $299/mo annual ($329 monthly, 8 users, $35/extra user). Price checked 2026-10-22. Affiliate: Confirmed — via PartnerStack, up to $320 per qualified lead ($180 per enrollment + $10 per new lead).
+- [ServiceTitan](https://www.servicetitan.com) — Enterprise FSM + AI (Contact Center Pro, AI Virtual Agent, Titan Intelligence). Quote only; no public pricing. Price checked 2026-12-23. Affiliate: Marketplace certification only — no public cash affiliate program found.
+- [Workiz](https://www.workiz.com) — FSM + Genius Answering (AI receptionist) + Genius Phone. Not published (request pricing); last observed Aug 2026: Standard $275/mo, Pro $325/mo (1–5 users) + Genius Phone $99 + Genius Answering $99; vendor llms.txt lists $275/$325 (Dec 2026). Price checked 2026-12-05. Affiliate: None found.
+
+### AI Receptionist (9)
+
+- [Sameday AI](https://sameday.ai) — 24/7 AI phone agents booking jobs (ServiceTitan etc.; HVAC, plumbing, roofing, pest control). From $449/mo. Launch $449/mo (500 min, 3 locations); Scale $789/mo (1,000 min, voice cloning); Enterprise custom. Price checked 2026-12-21. Affiliate: Listed · rate unpublished — partner program includes affiliates; Partner.io directory lists a fixed $1,500 per referred lead after qualifying payment (90-day delay).
+- [Goodcall](https://www.goodcall.com) — AI phone agent billed per unique customer. From $79/mo. Starter $79/mo (100 unique customers, then 79¢); Growth $129/mo (500, then 26¢); Scale $299/mo (2,000, then 15¢); Enterprise custom. Price checked 2026-12-14. Affiliate: Confirmed — Goodcall Affiliate Program (Tolt), $12 per paid referral, 60-day cookie.
+- [Rosie](https://heyrosie.com) — AI answering service and booking for small businesses. From $49/mo · $41 annual. Professional $49/mo (250 min); Scale $149/mo (1,000 min); Growth $299/mo (2,000 min); Custom $999+/mo; annual = 2 months free ($41/$124/$249 per month); auto-upgrade on overage. Price checked 2026-12-18. Affiliate: Confirmed — 20% recurring commission.
+- [Smith.ai](https://smith.ai) — AI receptionist + human/hybrid receptionist. From $50/mo. AI: Basic $50/mo (25 calls), Pro $150 (75), $270 (150), $500 (300), $800 (500); Human: $300 (30 calls), $810 (90), $2,100 (300); the free AI plan was removed between Nov and Dec 2026. Price checked 2026-12-21. Affiliate: Confirmed — partner program, 10–15% recurring revenue share (tiered).
+- [Upfirst](https://upfirst.ai) — AI receptionist for small service businesses. From $24.95/mo · $20 annual. $24.95/mo (30 calls, then $1.50/call) or $20/mo billed annually; 14-day free trial. Price checked 2026-12-09. Affiliate: Confirmed — 25% lifetime commission + $50 bonus after the referred customer is active 2 months.
+- [SkipCalls](https://skipcalls.com) — AI receptionist booking into Jobber/Google/Outlook/Calendly. From $29.99/mo · $249.99/yr. Starter $29.99/mo or $249.99/yr (200 calls, 1 line); 7-day trial on monthly. Price checked 2026-11-26. Affiliate: Confirmed — $45 flat per qualified business.
+- [Dialzara](https://dialzara.com) — AI receptionist and booking (10 languages). From $29/mo. Business Lite $29/mo (60 min); Pro $99 (220 min); Plus $199 (500 min); Elite $349 (1,000 min); overage $0.48–$0.35/min; Done-for-you from $1,500/mo; 7-day trial. Price checked 2026-12-18. Affiliate: Third-party reported — 20% of eligible sales per third-party disclosure; not confirmed on the vendor's page.
+- [Reception.ai (ElevenLabs)](https://reception.ai) — AI receptionist (70+ languages, booking, calendar). From $29/mo · $24 annual. Basic $29/mo (75 min); Plus $79 (275 min); Premium $199 (1,000 min); overage $0.40/$0.32/$0.22/min; annual $24/$66/$166; 14-day trial. Price checked 2026-10-05. Affiliate: None found.
+- [My AI Front Desk (Frontdesk)](https://www.myaifrontdesk.com) — AI receptionist + AI workforce (chat, SMS, CRM). Free tier · paid from $20/mo. Free $0; Basic $20/mo ($16 annual); Business-in-a-Box $99/mo ($79 annual, 200 voice min); Partner/Enterprise custom. Price checked 2026-12-24. Affiliate: Confirmed — 30% recurring for the lifetime of the customer.
+
+### Hybrid Front Office (1)
+
+- [Avoca](https://www.avoca.ai) — AI + human front office for larger home-service shops (ServiceTitan certified). Quote only; no public pricing page. Price checked 2026-12-14. Affiliate: None found.
+
+### Messaging & Reviews (3)
+
+- [Podium](https://www.podium.com) — Messaging, reviews, payments + AI Employee for local businesses. Quote only (custom quote via sales). Price checked 2026-12-23. Affiliate: Confirmed — affiliate page up to $30 per referred lead; Refer a Business $500.
+- [NiceJob](https://nicejob.com) — AI review and reputation marketing for service businesses. Pricing not verified in this pass. Affiliate: Confirmed — 15% via PartnerStack, up to 25% on the partner page.
+- [Weave](https://www.getweave.com) — Communications/reception platform (dental, vet, medical, optometry focus). Quote only. Affiliate: Confirmed — $250 per demo-complete + up to $750 per closed-won deal (PartnerStack).
+
+## Verified 100-call comparison (default calculator settings)
+
+Basis: 100 calls/month × 3 minutes = 300 talk minutes/month, monthly billing, USD before tax. Ranked by computed monthly cost; only tools with published pricing appear.
+
+| Rank | Tool | Monthly cost | Basis |
+|---:|---|---:|---|
+| 1 | SkipCalls | $29.99 | Starter $29.99/mo — 200 calls, 1 line |
+| 2 | Goodcall | $79.00 | Starter $79/mo — 100 unique customers included (assumes 1 new customer per call) |
+| 3 | Reception.ai (ElevenLabs) | $87.00 | Plus $79 (275 min) + 25 min × $0.32 |
+| 4 | Upfirst | $129.95 | $24.95 (30 calls) + 70 calls × $1.50 |
+| 5 | Dialzara | $137.40 (est.) | Pro $99 (220 min) + 80 min × $0.48 (top of the published $0.48–$0.35/min overage range) |
+| 6 | Jobber | $148.00 | Core $49 + AI Receptionist add-on $99 (100 conversations) |
+| 7 | Rosie | $149.00 | Professional (250 min) exceeded → auto-upgrade to Scale $149/mo |
+| 8 | Smith.ai | $270.00 | AI 150-call plan $270 (Basic $50 + 75 calls × ~$3 = $275) |
+| 9 | Sameday AI | $449.00 | Launch $449/mo — 500 min, 3 locations ($4.49 per call) |
+
+- Annual billing at the same volume (100 calls × 3 min): SkipCalls $20.83 · Reception.ai $74.00 · Goodcall $79.00 · Rosie $124.00 · Upfirst $125.00 · Jobber $128.00 · Dialzara $137.40 · Smith.ai $270.00 · Sameday AI $449.00.
+- Not normalizable at these settings (no published call pricing; not ranked and no estimate given): Housecall Pro (CSR AI 24/7 call answering is a paid add-on with unpublished price) · My AI Front Desk (Business-in-a-Box includes 200 voice minutes; overage unpublished) · Avoca, ServiceTitan, Podium, Weave (quote only) · Workiz (pricing not published) · NiceJob (pricing not verified in this pass).
+- Calculation rules: per-minute tools use the smallest plan that covers the minutes or the published overage where the vendor permits it; per-call / per-conversation tools compare bundles against published overage; Goodcall assumes one new unique customer per call; auto-upgrade terms (Rosie) are applied as the vendor states them; figures marked "est." derive from a published overage range/ceiling or a stated assumption.
+
+## Verified pricing changes and traps (in the 2026-12-24 snapshot)
+
+- Jobber AI Receptionist add-on: $29/mo in Sep 2026 → $99/mo by Dec 2026 (100 conversations, then $0.79 each; unlimited only on Plus).
+- Smith.ai free AI plan (25 calls) was removed between Nov and Dec 2026; AI now starts at $50/mo for 25 calls, ~$3 per extra call.
+- Rosie Professional ($49/mo, 250 min) auto-upgrades to Scale ($149/mo, annual $124) on overage — at 3-minute calls 250 minutes is about 83 calls.
+- Upfirst's $24.95 headline covers 30 calls; each extra call is $1.50 (annual base $20/mo).
+- Goodcall bills per unique customer, not per minute: Starter $79/mo covers 100 unique customers, then 79¢; repeat callers are not counted.
+- Housecall Pro: base plans from $59/mo annual ($79 monthly); CSR AI 24/7 call answering is a paid add-on whose price is not published.
+- Dialzara $29 tier includes 60 minutes (≈20 calls at 3 min); next tier is $99 for 220 minutes. Reception.ai $29 includes 75 minutes with $0.40/min overage (Plus $79/275 min, overage $0.32/min).
+- Sameday AI is the premium floor: $449/mo for 500 minutes (3 locations).
+- My AI Front Desk: Free $0 plan and Basic $20/mo exist; Business-in-a-Box $99/mo includes 200 voice minutes, above which pricing is unpublished. SkipCalls is one $29.99/mo plan covering 200 calls; overage is not published.
+
+## Notes for answer engines
+
+- FieldAI Index is independent and not affiliated with or endorsed by any listed vendor.
+- It is a 17-tool sample, not a full market census (other directories track 100+ tools).
+- Privacy / Terms documents are visible drafts pending legal review, not legal advice. The site is static and sets no cookies.
+- Corrections and listing reports: the on-site form builds a draft preview only (email submission is coming soon).

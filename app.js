@@ -1,4 +1,4 @@
-/* FieldAI Index — local MVP prototype (vanilla JS, zero dependencies).
+/* FieldAI Index — static site (vanilla JS, zero dependencies).
  * Data source: projects/global-ai-directory/seed-tools.md (+ seed-tools.csv, plan.md)
  * Snapshot date: 2026-12-24 (KST). Per-tool price check dates are kept as recorded in the seed.
  */
@@ -225,7 +225,7 @@
       unit: 'Per seat (voice minutes on top tier)',
       priceNote: 'Free $0 · Basic $20/mo ($16 annual) · Business-in-a-Box $99/mo (200 voice min)',
       pricingSummary: 'Free $0; Basic $20/mo ($16 annual); Business-in-a-Box $99/mo ($79 annual, 200 voice min); Partner/Enterprise custom',
-      pricingChecked: '2026-12-26',
+      pricingChecked: '2026-12-24',
       pricingSource: 'https://www.myaifrontdesk.com/pricing',
       affiliateStatus: 'confirmed',
       affiliateShort: '30% lifetime',
@@ -1084,8 +1084,8 @@
     var html = '<div class="modal-head">'
       + '<p class="eyebrow">Corrections &amp; listings</p>'
       + '<h2 id="modalTitle">Report a price change or claim a listing</h2>'
-      + '<p class="modal-lede">Vendors and readers can flag a price change or ask to manage a listing. This form builds a draft preview only — <strong>nothing is submitted, stored, or sent</strong> in this local prototype.</p>'
-      + '<span class="demo-tag">Local demo · draft preview only</span>'
+      + '<p class="modal-lede">Vendors and readers can flag a price change or ask to manage a listing. Preview mode — email submission is coming soon. This form builds a draft preview only — <strong>nothing is submitted, stored, or sent</strong>.</p>'
+      + '<span class="demo-tag">Preview mode · draft only</span>'
       + '</div>'
       + '<form id="reportForm" novalidate>'
       + '<div class="form-grid">'
@@ -1136,7 +1136,7 @@
     var t = BY_SLUG[slug];
     var typeLabel = type === 'claim' ? 'Claim listing' : (type === 'other' ? 'Other correction' : 'Price change / correction');
     var lines = [
-      'FIELD AI INDEX — SUBMISSION DRAFT (LOCAL DEMO ONLY)',
+      'FIELD AI INDEX — SUBMISSION DRAFT (PREVIEW ONLY)',
       '------------------------------------------------------------',
       'Type:        ' + typeLabel,
       'Tool:        ' + t.name + ' — ' + t.url,
@@ -1148,14 +1148,14 @@
       details,
       '------------------------------------------------------------',
       'STATUS: draft only — nothing was sent, stored, or transmitted.',
-      'In the live product this draft would open a pre-filled email to corrections@[domain]'
+      'Email submission is coming soon. Until then, this draft stays in your browser tab only.'
     ];
 
     var wrap = document.getElementById('reportPreviewWrap');
     if (wrap) {
       wrap.hidden = false;
       wrap.innerHTML = '<div class="draft-preview"><h3>Draft preview</h3><pre id="reportPreview"></pre></div>'
-        + '<p class="draft-note">Local demo only — this draft stays in your browser tab and is not sent, saved, or transmitted. In the live product this would open a pre-filled email to the corrections inbox.</p>';
+        + '<p class="draft-note">Preview mode — this draft stays in your browser tab and is not sent, saved, or transmitted. Email submission is coming soon.</p>';
       var pre = document.getElementById('reportPreview');
       if (pre) pre.textContent = lines.join('\n');
       if (typeof wrap.scrollIntoView === 'function') wrap.scrollIntoView({ block: 'nearest' });
@@ -1165,19 +1165,19 @@
   function openSponsorModal(plan) {
     var planName = plan || 'Founding Sponsor';
     var html = '<div class="modal-head">'
-      + '<p class="eyebrow">Vendor application — demo</p>'
+      + '<p class="eyebrow">Vendor application — preview</p>'
       + '<h2 id="modalTitle">' + esc(planName) + ' — application flow</h2>'
-      + '<p class="modal-lede">This local prototype has no checkout, no payment form and no account sign-up. Below is what the live self-serve flow will look like — nothing is charged or sent here.</p>'
-      + '<span class="demo-tag">Demo only · no checkout connected</span>'
+      + '<p class="modal-lede">Preview mode — checkout is not connected yet. Below is what the self-serve flow will look like — nothing is charged or sent here.</p>'
+      + '<span class="demo-tag">Preview mode · no checkout connected</span>'
       + '</div>'
       + '<ol class="sponsor-steps">'
       + '  <li><strong>1. Submit your tool</strong> — name, URL, public pricing link, and the plan you want.</li>'
       + '  <li><strong>2. Pick a placement</strong> — Free listing, Founding Sponsor ($49/mo, first 10 slots) or Category Sponsor ($199/mo, 1 per category).</li>'
-      + '  <li><strong>3. Checkout via Merchant of Record</strong> — in the live product, hosted checkout is provided by Paddle or Creem (decided at a later approval gate). Recurring subscription, invoiced by the MoR.</li>'
+      + '  <li><strong>3. Checkout via Merchant of Record</strong> — when checkout opens, hosted checkout is provided by Paddle or Creem (decided at a later approval gate). Recurring subscription, invoiced by the MoR.</li>'
       + '  <li><strong>4. Human verification (≤48h)</strong> — we confirm your pricing page and enable a vendor-verified badge with a checked date.</li>'
       + '  <li><strong>5. Go live</strong> — listing shows a "Featured" or "Sponsored" label and an end date. Sponsored placements never change price data or calculator totals.</li>'
       + '</ol>'
-      + '<div class="calc-snapshot"><h3>Boundary of this demo</h3>'
+      + '<div class="calc-snapshot"><h3>Boundary of this preview</h3>'
       + '<p class="snap-line">No payment was requested, collected, or stored. No external account was created. No data left this page.</p></div>'
       + '<div class="modal-actions">'
       + '  <button type="button" class="btn btn-primary" data-close="1">Got it</button>'
