@@ -467,7 +467,7 @@
           cost: 449,
           plan: 'Launch — 500 min, 3 locations',
           breakdown: '$449/mo includes 500 min & 3 locations',
-          flags: [{ tone: 'warn', text: 'Premium floor: $449/mo — the highest per-call cost in the seed set at this volume' }],
+          flags: [{ tone: 'warn', text: 'Premium floor: $449/mo — the highest per-call cost in the 17-tool sample at this volume' }],
           est: false
         };
       }
@@ -888,9 +888,9 @@
       'use:hybrid': 'Use case: tools that pair AI with human receptionists — Smith.ai (hybrid option) and Avoca.',
       'use:reviews': 'Use case: reviews & reputation — Podium and NiceJob.',
       'use:multi': 'Use case: multilingual receptionists — Dialzara (10 languages) and Reception.ai (70+ languages).',
-      'trade:hvac': 'Trade: HVAC, plumbing & electrical. General-purpose tools are shown for every home-service trade; Sameday AI and Housecall Pro explicitly name this trade in the seed sources.',
+      'trade:hvac': 'Trade: HVAC, plumbing & electrical. General-purpose tools are shown for every home-service trade; Sameday AI and Housecall Pro explicitly name this trade in our source notes.',
       'trade:roof': 'Trade: roofing & pest control. Sameday AI explicitly names both trades; general-purpose tools serve all home-service trades.',
-      'trade:adjacent': 'Vertical: dental, vet, medical, optometry — Weave is the only adjacent-vertical tool in the seed set (not a home-service trade).'
+      'trade:adjacent': 'Vertical: dental, vet, medical, optometry — Weave is the only adjacent-vertical tool in the 17-tool sample (not a home-service trade).'
     };
     return map[useVal] || '';
   }
