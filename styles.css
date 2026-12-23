@@ -525,6 +525,13 @@ button {
   border: 1px solid var(--line);
 }
 
+.badge-vendor {
+  background: var(--brand);
+  color: #fff;
+  border: 1px solid var(--brand-ink);
+  letter-spacing: 0.01em;
+}
+
 .chips {
   display: flex;
   flex-wrap: wrap;
@@ -1590,6 +1597,18 @@ input[type="range"] {
   margin-top: 12px;
   color: var(--ink-2);
   font-size: 0.95rem;
+}
+
+.vendor-note {
+  margin-top: 12px;
+  padding: 9px 12px;
+  border: 1px solid #9fd3cc;
+  border-left: 4px solid var(--brand);
+  border-radius: 10px;
+  background: var(--brand-soft);
+  color: var(--brand-ink);
+  font-size: 0.8rem;
+  line-height: 1.5;
 }
 
 .dossier-grid {

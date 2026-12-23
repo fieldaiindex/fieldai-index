@@ -172,14 +172,17 @@
       useCase: 'AI receptionist booking into Jobber/Google/Outlook/Calendly',
       pricePublic: true, startPrice: 20.83,
       startLabel: 'From $29.99/mo · $249.99/yr',
-      unit: 'Per call (200-call plan)',
-      priceNote: '200 calls, 1 line · 7-day trial (monthly)',
-      pricingSummary: 'Starter $29.99/mo or $249.99/yr (200 calls, 1 line); 7-day trial on monthly',
-      pricingChecked: '2026-11-26',
+      unit: 'Per call / per minute (Starter · PRO · Business)',
+      priceNote: 'Starter 200 calls · PRO 350 calls · Business 1,000 min + $0.19/min overage · Live demo +1 (888) 884-9511 (no signup)',
+      pricingSummary: 'Starter $29.99/mo or $249.99/yr ($20.83/mo eq.) — 1 AI agent, 1 phone number, up to 200 calls/mo (fair usage, any call length); 7-day free trial on monthly billing (annual billed at signup); PRO $49.99/mo or $499.99/yr ($41.66/mo eq.) — 3 AI agents, 3 phone numbers, up to 350 calls/mo (fair usage); 7-day free trial on iOS/Android app only (no web PRO trial); Business $129/mo or $1,290/yr ($107.50/mo eq.) — 10 AI agents, 10 phone numbers, 1,000 min/mo + $0.19/min overage (customer-configurable monthly cap), no free trial; Enterprise custom pricing starting from 1,500 min/mo; Live demo (no signup required): +1 (888) 884-9511',
+      pricingChecked: '2026-12-24',
+      vendorVerified: 'Verified by vendor · Dec 24, 2026',
+      vendorVerifiedNote: 'SkipCalls Team confirmed these plans, trial terms, live demo number and active partner link by email on Dec 24, 2026 (01:57 KST).',
+      demoPhone: '+1 (888) 884-9511',
       pricingSource: 'https://skipcalls.com/pricing',
       affiliateStatus: 'confirmed',
       affiliateShort: '$45 flat',
-      affiliateSummary: 'Active partner link (Partner ID head594) · $45 flat per qualified business (paid after second monthly payment / yearly plan; 3+ callers in 30 days)',
+      affiliateSummary: 'Active partner link (Partner ID head594) confirmed by SkipCalls on 2026-12-24 · $45 flat per qualified business (paid after second monthly payment / yearly plan; 3+ callers in 30 days)',
       affiliateSource: 'https://skipcalls.com/affiliates',
       useTags: ['phone'], tradeTags: ['general'],
       quoteReason: ''
@@ -612,15 +615,61 @@
     },
 
     'skipcalls': function (c) {
-      if (c.calls > 200) {
-        return { excluded: true, reason: 'Starter covers 200 calls; overage pricing is not published (' + c.calls + ' calls requested).' };
-      }
       var annual = c.billing === 'annual';
-      var cost = annual ? Math.round((249.99 / 12) * 100) / 100 : 29.99;
+      if (c.calls <= 200) {
+        var starterCost = annual ? 20.83 : 29.99;
+        return {
+          cost: starterCost,
+          plan: 'Starter — 200 calls/mo',
+          breakdown: annual
+            ? '$249.99/yr = ' + fmtUsd(starterCost) + '/mo — Starter: 200 calls/mo (fair usage, any call length), 1 AI agent, 1 phone number'
+            : '$29.99/mo — Starter: 200 calls/mo (fair usage, any call length), 1 AI agent, 1 phone number',
+          flags: [
+            { tone: 'info', text: annual ? 'Annual is billed at signup — the 7-day free trial applies to monthly billing only' : '7-day free trial on monthly billing' },
+            { tone: 'good', text: 'Verified by vendor · Dec 24, 2026 — SkipCalls Team confirmed the Starter tier by email' }
+          ],
+          est: false
+        };
+      }
+      if (c.calls <= 350) {
+        var proCost = annual ? 41.66 : 49.99;
+        return {
+          cost: proCost,
+          plan: 'PRO — 350 calls/mo',
+          breakdown: annual
+            ? '$499.99/yr = ' + fmtUsd(proCost) + '/mo — PRO: 350 calls/mo (fair usage), 3 AI agents, 3 phone numbers'
+            : '$49.99/mo — PRO: 350 calls/mo (fair usage), 3 AI agents, 3 phone numbers',
+          flags: [
+            { tone: 'info', text: annual ? 'Annual $499.99/yr = $41.66/mo (vendor monthly-equivalent); trial is app-only on monthly billing' : '7-day free trial in the iOS/Android apps only (no web PRO trial)' },
+            { tone: 'good', text: 'Verified by vendor · Dec 24, 2026 — SkipCalls Team confirmed the PRO tier by email' }
+          ],
+          est: false
+        };
+      }
+      /* Above 350 calls/mo: Business — 1,000 min/mo included, then a published $0.19/min overage
+       * (customer-configurable monthly spending cap). */
+      var m = c.totalMinutes;
+      var baseCost = annual ? 107.5 : 129;
+      var extraMin = Math.max(0, m - 1000);
+      var overage = Math.round(extraMin * 0.19 * 100) / 100;
+      var bizCost = Math.round((baseCost + overage) * 100) / 100;
+      var bizFlags = [];
+      if (extraMin > 0) {
+        bizFlags.push({ tone: 'warn', text: extraMin + ' min over 1,000 included × $0.19/min = ' + fmtUsd(overage) + ' (a customer-set monthly spending cap applies — confirm it covers this)' });
+      } else {
+        bizFlags.push({ tone: 'info', text: fmtNum(m) + ' talk min at these settings — within the 1,000 min included' });
+      }
+      if (m >= 1500) {
+        bizFlags.push({ tone: 'info', text: 'Enterprise custom pricing starts at 1,500 min/mo — ask SkipCalls for a quote at this volume' });
+      }
+      bizFlags.push({ tone: 'info', text: annual ? 'Business: 10 AI agents, 10 phone numbers, no free trial · annual $107.50/mo equivalent' : 'Business: 10 AI agents, 10 phone numbers, no free trial' });
+      bizFlags.push({ tone: 'good', text: 'Verified by vendor · Dec 24, 2026 — SkipCalls Team confirmed the Business tier by email' });
       return {
-        cost: cost, plan: 'Starter — 200 calls, 1 line',
-        breakdown: annual ? '$249.99/yr = ' + fmtUsd(cost) + '/mo' : '$29.99/mo — 200 calls, 1 line',
-        flags: [{ tone: 'info', text: 'Single plan; 7-day trial on monthly billing' }],
+        cost: bizCost,
+        plan: 'Business — 1,000 min/mo' + (extraMin ? ' + overage' : ''),
+        breakdown: (annual ? '$107.50/mo (annual $1,290/yr)' : '$129/mo')
+          + (extraMin ? ' + ' + extraMin + ' min × $0.19 = ' + fmtUsd(bizCost) : ' — 1,000 min/mo included'),
+        flags: bizFlags,
         est: false
       };
     },
@@ -758,6 +807,7 @@
       + '  <div class="calc-topline">'
       + '    <button type="button" class="tool-link" data-detail="' + esc(r.tool.slug) + '">' + esc(r.tool.name) + '</button>'
       + '    <span class="calc-plan">' + esc(r.plan) + '</span>' + estPill
+      + (r.tool.vendorVerified ? ' <span class="badge badge-vendor">✓ ' + esc(r.tool.vendorVerified) + '</span>' : '')
       + '  </div>'
       + '  <div class="bar" aria-hidden="true"><span style="width:' + pct + '%"></span></div>'
       + '  <div class="calc-breakdown">' + esc(r.breakdown || '') + '</div>'
@@ -922,7 +972,9 @@
     return '<tr data-slug="' + esc(t.slug) + '">'
       + '<td data-label="Tool">'
       + '  <button type="button" class="tool-link" data-detail="' + esc(t.slug) + '">' + esc(t.name) + '</button>'
-      + '  <div class="tool-meta"><span class="badge badge-verified">✓ Checked: ' + CHECKED + '</span>' + priceChecked + '</div>'
+      + '  <div class="tool-meta"><span class="badge badge-verified">✓ Checked: ' + CHECKED + '</span>'
+      + (t.vendorVerified ? '<span class="badge badge-vendor">✓ ' + esc(t.vendorVerified) + '</span>' : '')
+      + priceChecked + '</div>'
       + '  <a class="ext-link" href="' + esc(outboundUrl(t)) + '" target="_blank" rel="' + outboundRel(t) + '">' + esc(hostOf(t.url)) + ' ↗</a>'
       + (t.affiliateUrl ? ' <span class="aff-tag">Affiliate link</span>' : '')
       + (t.affiliateUrl ? '<div class="aff-disclosure">' + esc(AFFILIATE_DISCLOSURE) + '</div>' : '')
@@ -1061,9 +1113,11 @@
       + '  <span class="pill pill-cat">' + esc(t.category) + '</span>'
       + '  <span class="badge badge-verified">✓ Checked: ' + CHECKED + '</span>'
       + '  <span class="badge badge-plain">Price checked: ' + esc(t.pricingChecked || 'not verified') + '</span>'
+      + (t.vendorVerified ? '  <span class="badge badge-vendor">✓ ' + esc(t.vendorVerified) + '</span>' : '')
       + '</div>'
       + '<p class="modal-lede">' + esc(t.useCase) + '</p>'
       + '<div class="chips">' + chips + '</div>'
+      + (t.vendorVerified ? '<p class="vendor-note"><strong>✓ ' + esc(t.vendorVerified) + '</strong> — ' + esc(t.vendorVerifiedNote || '') + '</p>' : '')
       + '</div>'
       + '<div class="dossier-grid">'
       + '<section>'
