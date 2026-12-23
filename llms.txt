@@ -6,14 +6,14 @@
 - Sitemap: https://fieldaiindex.github.io/fieldai-index/sitemap.xml
 - Snapshot date: 2026-12-24 (KST). Per-tool price-checked dates are listed below.
 - All prices are USD, before tax, as advertised on the vendor's public page at the price-checked date. Prices change often — confirm on the vendor's site before buying.
-- Affiliate disclosure: FieldAI Index is reader-supported. Some outbound vendor links are affiliate/sponsored links, and clearly-labeled Featured/Sponsored placements are sold. Compensation never changes price data, calculator totals or calculator order. Paid placements are capped (up to 3 Featured per category, 1 Category Sponsor).
+- Affiliate disclosure: FieldAI Index is reader-supported. Some outbound vendor links are affiliate/sponsored links, and clearly-labeled Featured/Sponsored placements are sold. Compensation never changes price data, calculator totals or calculator order. Paid placements are capped (up to 3 Featured per category, 1 Category Sponsor). Disclosure: We may earn a commission if you sign up through our affiliate links, at no extra cost to you.
 
 ## What the site covers
 
 - Four categories: FSM + AI (4 tools), AI Receptionist (9), Hybrid Front Office (1), Messaging & Reviews (3).
 - Starting price = lowest advertised monthly price, using the annual-billing monthly equivalent where offered (the annual option is noted).
 - A normalized 100-call cost calculator: monthly calls × average call duration (default 100 calls × 3 min = 300 minutes, monthly billing) puts per-minute, per-call, per-conversation, per-unique-customer and per-seat pricing on one basis. Only tools with published pricing are ranked.
-- Affiliate / partner program status is recorded per tool: Confirmed (11), Listed · rate unpublished (1: Sameday AI), Third-party reported (1: Dialzara), Marketplace certification (1: ServiceTitan), None found (3: Reception.ai, Avoca, Workiz).
+- Affiliate / partner program status is recorded per tool: Confirmed (10), Listed · rate unpublished (1: Sameday AI), Third-party reported (1: Dialzara), Marketplace certification (1: ServiceTitan), None found (3: Reception.ai, Avoca, Workiz), Ended · official 410 (1: My AI Front Desk).
 
 ## The 17 tools and starting prices (snapshot 2026-12-24)
 
@@ -31,10 +31,10 @@
 - [Rosie](https://heyrosie.com) — AI answering service and booking for small businesses. From $49/mo · $41 annual. Professional $49/mo (250 min); Scale $149/mo (1,000 min); Growth $299/mo (2,000 min); Custom $999+/mo; annual = 2 months free ($41/$124/$249 per month); auto-upgrade on overage. Price checked 2026-12-18. Affiliate: Confirmed — 20% recurring commission.
 - [Smith.ai](https://smith.ai) — AI receptionist + human/hybrid receptionist. From $50/mo. AI: Basic $50/mo (25 calls), Pro $150 (75), $270 (150), $500 (300), $800 (500); Human: $300 (30 calls), $810 (90), $2,100 (300); the free AI plan was removed between Nov and Dec 2026. Price checked 2026-12-21. Affiliate: Confirmed — partner program, 10–15% recurring revenue share (tiered).
 - [Upfirst](https://upfirst.ai) — AI receptionist for small service businesses. From $24.95/mo · $20 annual. $24.95/mo (30 calls, then $1.50/call) or $20/mo billed annually; 14-day free trial. Price checked 2026-12-09. Affiliate: Confirmed — 25% lifetime commission + $50 bonus after the referred customer is active 2 months.
-- [SkipCalls](https://skipcalls.com) — AI receptionist booking into Jobber/Google/Outlook/Calendly. From $29.99/mo · $249.99/yr. Starter $29.99/mo or $249.99/yr (200 calls, 1 line); 7-day trial on monthly. Price checked 2026-11-26. Affiliate: Confirmed — $45 flat per qualified business.
+- [SkipCalls](https://skipcalls.com/p/head594/home) — AI receptionist booking into Jobber/Google/Outlook/Calendly. From $29.99/mo · $249.99/yr. Starter $29.99/mo or $249.99/yr (200 calls, 1 line); 7-day trial on monthly. Price checked 2026-11-26. Affiliate: Confirmed — $45 flat per qualified business. FieldAI Index uses its active affiliate link: https://skipcalls.com/p/head594/home (labeled on the site with rel="sponsored noopener noreferrer"; disclosure: we may earn a commission if you sign up through our affiliate links, at no extra cost to you).
 - [Dialzara](https://dialzara.com) — AI receptionist and booking (10 languages). From $29/mo. Business Lite $29/mo (60 min); Pro $99 (220 min); Plus $199 (500 min); Elite $349 (1,000 min); overage $0.48–$0.35/min; Done-for-you from $1,500/mo; 7-day trial. Price checked 2026-12-18. Affiliate: Third-party reported — 20% of eligible sales per third-party disclosure; not confirmed on the vendor's page.
 - [Reception.ai (ElevenLabs)](https://reception.ai) — AI receptionist (70+ languages, booking, calendar). From $29/mo · $24 annual. Basic $29/mo (75 min); Plus $79 (275 min); Premium $199 (1,000 min); overage $0.40/$0.32/$0.22/min; annual $24/$66/$166; 14-day trial. Price checked 2026-10-05. Affiliate: None found.
-- [My AI Front Desk (Frontdesk)](https://www.myaifrontdesk.com) — AI receptionist + AI workforce (chat, SMS, CRM). Free tier · paid from $20/mo. Free $0; Basic $20/mo ($16 annual); Business-in-a-Box $99/mo ($79 annual, 200 voice min); Partner/Enterprise custom. Price checked 2026-12-24. Affiliate: Confirmed — 30% recurring for the lifetime of the customer.
+- [My AI Front Desk (Frontdesk)](https://www.myaifrontdesk.com) — AI receptionist + AI workforce (chat, SMS, CRM). Free tier · paid from $20/mo. Free $0; Basic $20/mo ($16 annual); Business-in-a-Box $99/mo ($79 annual, 200 voice min); Partner/Enterprise custom. Price checked 2026-12-24. Affiliate: Ended — the official affiliate page returns HTTP 410 Gone ("The affiliate program has ended. Frontdesk no longer offers an affiliate program.", checked 2026-12-24); no affiliate link is used.
 
 ### Hybrid Front Office (1)
 

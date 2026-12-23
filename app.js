@@ -28,8 +28,11 @@
     'listed-commission-unpublished': { label: 'Listed · rate unpublished', tone: 'info' },
     'third-party-reported': { label: 'Third-party reported', tone: 'info' },
     'partner-marketplace': { label: 'Marketplace certification', tone: 'info' },
+    'ended': { label: 'Ended · official 410', tone: 'muted' },
     'not-found': { label: 'None found', tone: 'muted' }
   };
+
+  var AFFILIATE_DISCLOSURE = 'Disclosure: We may earn a commission if you sign up through our affiliate links, at no extra cost to you.';
   var HAS_AFFILIATE = ['confirmed', 'listed-commission-unpublished', 'third-party-reported'];
 
   /* ------------------------------------------------------------------ *
@@ -164,6 +167,7 @@
     },
     {
       no: 8, slug: 'skipcalls', name: 'SkipCalls', url: 'https://skipcalls.com',
+      affiliateUrl: 'https://skipcalls.com/p/head594/home',
       category: 'AI Receptionist',
       useCase: 'AI receptionist booking into Jobber/Google/Outlook/Calendly',
       pricePublic: true, startPrice: 20.83,
@@ -175,7 +179,7 @@
       pricingSource: 'https://skipcalls.com/pricing',
       affiliateStatus: 'confirmed',
       affiliateShort: '$45 flat',
-      affiliateSummary: '$45 flat per qualified business (paid after second monthly payment / yearly plan; 3+ callers in 30 days)',
+      affiliateSummary: 'Active partner link (Partner ID head594) · $45 flat per qualified business (paid after second monthly payment / yearly plan; 3+ callers in 30 days)',
       affiliateSource: 'https://skipcalls.com/affiliates',
       useTags: ['phone'], tradeTags: ['general'],
       quoteReason: ''
@@ -227,10 +231,11 @@
       pricingSummary: 'Free $0; Basic $20/mo ($16 annual); Business-in-a-Box $99/mo ($79 annual, 200 voice min); Partner/Enterprise custom',
       pricingChecked: '2026-12-24',
       pricingSource: 'https://www.myaifrontdesk.com/pricing',
-      affiliateStatus: 'confirmed',
-      affiliateShort: '30% lifetime',
-      affiliateSummary: '30% recurring for lifetime of customer (lifetime cookie claimed)',
-      affiliateSource: 'https://recurringcommission.com/programs/my-ai-front-desk/ ; https://aifilliate.com/program/frontdesk/',
+      affiliateStatus: 'ended',
+      affiliateShort: 'Program ended (official 410)',
+      affiliateSummary: 'Affiliate program ended — Frontdesk states "The affiliate program has ended. Frontdesk no longer offers an affiliate program." (official affiliate page returned HTTP 410 Gone, checked 2026-12-24) · No affiliate link is used · Third-party "30% lifetime" listings are outdated',
+      affiliateSource: 'https://www.myaifrontdesk.com/affiliate',
+      plainOfficialLink: true,
       useTags: ['phone'], tradeTags: ['general'],
       quoteReason: ''
     },
@@ -348,6 +353,12 @@
   TOOLS.forEach(function (t) { BY_SLUG[t.slug] = t; });
 
   function hasAffiliate(t) { return HAS_AFFILIATE.indexOf(t.affiliateStatus) !== -1; }
+
+  /* Outbound link: the tracked affiliate link where one is active, otherwise the vendor's official URL.
+   * rel="sponsored noopener noreferrer" for affiliate/partner links; an ended or plain official link
+   * (plainOfficialLink) stays a normal link with no sponsored marking. */
+  function outboundUrl(t) { return t.affiliateUrl || t.url; }
+  function outboundRel(t) { return t.plainOfficialLink ? 'noopener noreferrer' : 'sponsored noopener noreferrer'; }
 
   /* ------------------------------------------------------------------ *
    * Helpers
@@ -912,7 +923,9 @@
       + '<td data-label="Tool">'
       + '  <button type="button" class="tool-link" data-detail="' + esc(t.slug) + '">' + esc(t.name) + '</button>'
       + '  <div class="tool-meta"><span class="badge badge-verified">✓ Checked: ' + CHECKED + '</span>' + priceChecked + '</div>'
-      + '  <a class="ext-link" href="' + esc(t.url) + '" target="_blank" rel="sponsored noopener noreferrer">' + esc(hostOf(t.url)) + ' ↗</a>'
+      + '  <a class="ext-link" href="' + esc(outboundUrl(t)) + '" target="_blank" rel="' + outboundRel(t) + '">' + esc(hostOf(t.url)) + ' ↗</a>'
+      + (t.affiliateUrl ? ' <span class="aff-tag">Affiliate link</span>' : '')
+      + (t.affiliateUrl ? '<div class="aff-disclosure">' + esc(AFFILIATE_DISCLOSURE) + '</div>' : '')
       + '</td>'
       + '<td data-label="Category &amp; fit">'
       + '  <span class="pill pill-cat">' + esc(t.category) + '</span>'
@@ -1066,10 +1079,11 @@
       + '</div>'
       + '<div class="calc-snapshot"><h3>At your current calculator settings</h3>' + snap + '</div>'
       + '<div class="modal-actions">'
-      + '  <a class="btn btn-primary" href="' + esc(t.url) + '" target="_blank" rel="sponsored noopener noreferrer">Visit official site ↗</a>'
+      + '  <a class="btn btn-primary" href="' + esc(outboundUrl(t)) + '" target="_blank" rel="' + outboundRel(t) + '">' + esc(t.affiliateUrl ? 'Visit ' + t.name + ' (affiliate link) ↗' : 'Visit official site ↗') + '</a>'
       + '  <button type="button" class="btn" data-report="' + esc(t.slug) + '" data-type="price">Report a price change</button>'
       + '  <button type="button" class="btn" data-report="' + esc(t.slug) + '" data-type="claim">Claim this listing</button>'
-      + '</div>';
+      + '</div>'
+      + (t.affiliateUrl ? '<p class="aff-disclosure modal-aff-disclosure">' + esc(AFFILIATE_DISCLOSURE) + '</p>' : '');
 
     openModal(html);
   }

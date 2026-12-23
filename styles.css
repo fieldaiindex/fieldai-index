@@ -1177,6 +1177,36 @@ input[type="range"] {
   color: var(--ink-2);
 }
 
+.aff-tag {
+  display: inline-block;
+  margin-left: 6px;
+  padding: 1px 6px;
+  font-size: 0.62rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--accent);
+  background: var(--accent-soft);
+  border: 1px solid #f0d28a;
+  border-radius: 999px;
+  vertical-align: middle;
+  white-space: nowrap;
+}
+
+.aff-disclosure {
+  margin-top: 5px;
+  max-width: 260px;
+  font-size: 0.68rem;
+  line-height: 1.4;
+  color: var(--muted);
+}
+
+.modal-aff-disclosure {
+  max-width: none;
+  margin-top: 10px;
+  font-size: 0.78rem;
+}
+
 .empty {
   padding: 46px 20px;
   text-align: center;
@@ -1473,8 +1503,19 @@ input[type="range"] {
   gap: 7px;
 }
 
+.footer-disclosure {
+  margin-top: 26px;
+  padding: 12px 14px;
+  border: 1px solid #22364a;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.04);
+  color: #dbe6f0;
+  font-size: 0.82rem;
+  line-height: 1.5;
+}
+
 .footer-bottom {
-  margin-top: 32px;
+  margin-top: 20px;
   padding-top: 18px;
   border-top: 1px solid #22364a;
   display: flex;
