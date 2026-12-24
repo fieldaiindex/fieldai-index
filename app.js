@@ -6,14 +6,15 @@
   'use strict';
 
   var CHECKED = '2026-12-24';
-  var CATEGORIES = ['FSM + AI', 'AI Receptionist', 'Hybrid Front Office', 'Messaging & Reviews'];
+  var CATEGORIES = ['FSM + AI', 'AI Receptionist', 'Hybrid Front Office', 'Messaging & Reviews', 'CRM & Follow-Up'];
 
   var USE_LABELS = {
     phone: '24/7 AI phone answering',
     fsm: 'FSM + built-in AI',
     hybrid: 'Hybrid human + AI',
     reviews: 'Reviews & reputation',
-    multi: 'Multilingual'
+    multi: 'Multilingual',
+    followup: 'CRM & follow-up automation'
   };
 
   var TRADE_LABELS = {
@@ -36,7 +37,8 @@
   var HAS_AFFILIATE = ['confirmed', 'listed-commission-unpublished', 'third-party-reported'];
 
   /* ------------------------------------------------------------------ *
-   * 17-tool seed dataset (transcribed from seed-tools.md / .csv)
+   * 18-tool directory dataset: the 17-tool seed (seed-tools.md / .csv)
+   * plus GoHighLevel (CRM & Follow-Up, added 2026-12-24).
    * ------------------------------------------------------------------ */
   var TOOLS = [
     {
@@ -349,6 +351,25 @@
       affiliateSource: 'https://market.partnerstack.com/program/weavecommunicationsinc ; https://www.getweave.com/legal/affiliate-partner-agreement/',
       useTags: ['phone'], tradeTags: ['adjacent'],
       quoteReason: 'Quote only — communications platform with a dental/vet/medical focus.'
+    },
+    {
+      no: 18, slug: 'gohighlevel', name: 'GoHighLevel (HighLevel)', url: 'https://www.gohighlevel.com',
+      affiliateUrl: 'https://www.gohighlevel.com/?fp_ref=jeonga-c97123',
+      category: 'CRM & Follow-Up',
+      useCase: 'All-in-one CRM, missed-call text-back, booking calendars and review follow-up for local service businesses (Voice AI / Conversation AI are platform features sold with usage-based charges)',
+      pricePublic: true, startPrice: 97,
+      startLabel: 'From $97/mo · 14-day trial',
+      unit: 'Per platform subscription + usage-based telephony/AI',
+      priceNote: 'Starter $97/mo (3 sub-accounts) · Unlimited $297/mo · Founder $497/mo (SaaS mode) · Enterprise custom · phone/SMS/email/AI usage billed on top',
+      pricingSummary: 'Starter $97/mo — one business or a few clients, 3 sub-accounts, unlimited contacts and users; Unlimited $297/mo — unlimited sub-accounts, white-label desktop app, basic API access; Founder $497/mo — everything in Unlimited plus SaaS mode with unlimited reselling (the pricing FAQ calls this the Pro plan); Enterprise custom; 14-day free trial on any plan; usage-based charges apply for telephony, SMS, email and AI features; optional AI Employee add-on $50/mo (Growth) or $97/mo (Unlimited) per sub-account',
+      pricingChecked: '2026-12-24',
+      pricingSource: 'https://www.gohighlevel.com/pricing',
+      affiliateStatus: 'confirmed',
+      affiliateShort: '40% recurring',
+      affiliateSummary: 'HighLevel Affiliate Program (active affiliate link, ref code jeonga-c97123): 40% recurring commissions for direct referrals while the referred customer keeps an active paid subscription; monthly payouts typically on the 15th via Tipalti; 90-day last-click attribution, 45-day qualified status, $50 minimum (official affiliate agreement, checked 2026-12-24)',
+      affiliateSource: 'https://www.gohighlevel.com/joinaffiliate ; https://www.gohighlevel.com/affiliate-policy',
+      useTags: ['followup', 'reviews'], tradeTags: ['general'],
+      quoteReason: ''
     }
   ];
 
@@ -481,7 +502,7 @@
           cost: 449,
           plan: 'Launch — 500 min, 3 locations',
           breakdown: '$449/mo includes 500 min & 3 locations',
-          flags: [{ tone: 'warn', text: 'Premium floor: $449/mo — the highest per-call cost in the 17-tool sample at this volume' }],
+          flags: [{ tone: 'warn', text: 'Premium floor: $449/mo — the highest per-call cost in the 18-tool sample at this volume' }],
           est: false
         };
       }
@@ -743,6 +764,10 @@
       };
     },
 
+    'gohighlevel': function () {
+      return { excluded: true, reason: 'Platform subscription from $97/mo (Starter) plus usage-based telephony/AI charges — no per-call AI receptionist price is published, so it cannot be normalized per call.' };
+    },
+
     'my-ai-front-desk': function (c) {
       var m = c.totalMinutes;
       if (m > 200) {
@@ -947,11 +972,12 @@
       'use:phone': 'Use case: AI phone answering, booking and after-hours coverage.',
       'use:fsm': 'Use case: field-service management (FSM) suites with AI built in — Jobber, Housecall Pro, ServiceTitan, Workiz.',
       'use:hybrid': 'Use case: tools that pair AI with human receptionists — Smith.ai (hybrid option) and Avoca.',
-      'use:reviews': 'Use case: reviews & reputation — Podium and NiceJob.',
+      'use:reviews': 'Use case: reviews & reputation — Podium, NiceJob and GoHighLevel.',
       'use:multi': 'Use case: multilingual receptionists — Dialzara (10 languages) and Reception.ai (70+ languages).',
+      'use:followup': 'Use case: CRM, missed-call text-back and lead follow-up automation — GoHighLevel. (Systeme.io, a funnel and email companion, sits in the Follow-Up & Funnel Stack below the directory and is not part of this calculator.)',
       'trade:hvac': 'Trade: HVAC, plumbing & electrical. General-purpose tools are shown for every home-service trade; Sameday AI and Housecall Pro explicitly name this trade in our source notes.',
       'trade:roof': 'Trade: roofing & pest control. Sameday AI explicitly names both trades; general-purpose tools serve all home-service trades.',
-      'trade:adjacent': 'Vertical: dental, vet, medical, optometry — Weave is the only adjacent-vertical tool in the 17-tool sample (not a home-service trade).'
+      'trade:adjacent': 'Vertical: dental, vet, medical, optometry — Weave is the only adjacent-vertical tool in the 18-tool sample (not a home-service trade).'
     };
     return map[useVal] || '';
   }

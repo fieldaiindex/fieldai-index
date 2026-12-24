@@ -1,6 +1,6 @@
 # FieldAI Index
 
-> Independent, dated directory and normalized cost calculator for AI software used by home-services and field-service trades — HVAC, plumbing, electrical, roofing, pest control, landscaping and cleaning contractors. 17 tools are tracked as of the 2026-12-24 snapshot (KST): 11 have public pricing and 6 are quote-only or unpublished. Every published price carries the date its vendor page was checked and a link to the source; quote-only tools are never given an estimated price.
+> Independent, dated directory and normalized cost calculator for AI software used by home-services and field-service trades — HVAC, plumbing, electrical, roofing, pest control, landscaping and cleaning contractors. 18 tools are tracked as of the 2026-12-24 snapshot (KST): 12 have public pricing and 6 are quote-only or unpublished. A companion Follow-Up & Funnel Stack section separately covers Systeme.io (lead-capture funnels and email automation), which is not counted in the 18 tools and is not in the calculator. Every published price carries the date its vendor page was checked and a link to the source; quote-only tools are never given an estimated price.
 
 - Home: https://fieldaiindex.github.io/fieldai-index/
 - Sitemap: https://fieldaiindex.github.io/fieldai-index/sitemap.xml
@@ -10,13 +10,14 @@
 
 ## What the site covers
 
-- Four categories: FSM + AI (4 tools), AI Receptionist (9), Hybrid Front Office (1), Messaging & Reviews (3).
+- Five categories: FSM + AI (4 tools), AI Receptionist (9), Hybrid Front Office (1), Messaging & Reviews (3), CRM & Follow-Up (1: GoHighLevel).
 - Starting price = lowest advertised monthly price, using the annual-billing monthly equivalent where offered (the annual option is noted).
 - A normalized 100-call cost calculator: monthly calls × average call duration (default 100 calls × 3 min = 300 minutes, monthly billing) puts per-minute, per-call, per-conversation, per-unique-customer and per-seat pricing on one basis. Only tools with published pricing are ranked.
-- Affiliate / partner program status is recorded per tool: Confirmed (10), Listed · rate unpublished (1: Sameday AI), Third-party reported (1: Dialzara), Marketplace certification (1: ServiceTitan), None found (3: Reception.ai, Avoca, Workiz), Ended · official 410 (1: My AI Front Desk).
+- Affiliate / partner program status is recorded per tool: Confirmed (11), Listed · rate unpublished (1: Sameday AI), Third-party reported (1: Dialzara), Marketplace certification (1: ServiceTitan), None found (3: Reception.ai, Avoca, Workiz), Ended · official 410 (1: My AI Front Desk).
+- Active affiliate links on the site (each marked “AFFILIATE LINK” and served with rel="sponsored noopener noreferrer"): SkipCalls (partner ID head594, $45 flat) · GoHighLevel (40% recurring) · Systeme.io (60% lifetime recurring).
 - Vendor-verified pricing: SkipCalls carries a “Verified by vendor · Dec 24, 2026” badge — its team confirmed the plans, trial terms, live demo number and active partner link by email on 2026-12-24 (01:57 KST). No other tool carries this badge.
 
-## The 17 tools and starting prices (snapshot 2026-12-24)
+## The 18 tools and starting prices (snapshot 2026-12-24)
 
 ### FSM + AI (4)
 
@@ -47,6 +48,14 @@
 - [NiceJob](https://nicejob.com) — AI review and reputation marketing for service businesses. Pricing not verified in this pass. Affiliate: Confirmed — 15% via PartnerStack, up to 25% on the partner page.
 - [Weave](https://www.getweave.com) — Communications/reception platform (dental, vet, medical, optometry focus). Quote only. Affiliate: Confirmed — $250 per demo-complete + up to $750 per closed-won deal (PartnerStack).
 
+### CRM & Follow-Up (1)
+
+- [GoHighLevel (HighLevel)](https://www.gohighlevel.com/?fp_ref=jeonga-c97123) — All-in-one CRM, missed-call text-back, booking calendars and review follow-up for local service businesses (Voice AI / Conversation AI are platform features with usage-based charges). From $97/mo · 14-day trial. Starter $97/mo (3 sub-accounts, unlimited contacts and users); Unlimited $297/mo (unlimited sub-accounts, white-label desktop app, basic API access); Founder $497/mo (SaaS mode with unlimited reselling; the pricing FAQ calls it the Pro plan); Enterprise custom; optional AI Employee add-on $50/mo (Growth) or $97/mo (Unlimited) per sub-account; telephony, SMS, email and AI usage billed on top. Price checked 2026-12-24. Affiliate: Confirmed — HighLevel Affiliate Program, 40% recurring for direct referrals while the referred customer keeps an active paid subscription (90-day last-click, 45-day qualified status, $50 minimum, monthly payouts typically on the 15th). FieldAI Index uses its active affiliate link: https://www.gohighlevel.com/?fp_ref=jeonga-c97123 (marked AFFILIATE LINK; rel="sponsored noopener noreferrer"; disclosure: we may earn a commission if you sign up through our affiliate links, at no extra cost to you). Not verified by the vendor — no vendor-verification badge.
+
+## Follow-Up & Funnel Stack (companion tool — not in the 18-tool directory or calculator)
+
+- [Systeme.io](https://systeme.io/?sa=sa0289495884f475b6f75ef23acef531f43f612dfb) — Free-start lead-capture funnels, email automation, booking landing pages and websites for small businesses. Not an AI phone receptionist; kept outside the 18-tool count and the 100-call calculator. Free $0 (up to 2,000 contacts, 3 sales funnels, 1 automation rule, 1 custom domain; no credit card); Startup $17/mo (or $170/yr, 2 months free; up to 5,000 contacts, 10 funnels, 10 automation rules, 3 custom domains); Webinar $47/mo (or $470/yr; up to 10,000 contacts, 50 funnels, 100 automation rules, evergreen webinars); Unlimited $97/mo (or $970/yr; unlimited funnels, contacts, automation rules and custom domains); Teams custom; all plans include unlimited email sends, unlimited sub-accounts and 0% transaction fees. Price checked 2026-12-24. Affiliate: Confirmed — Systeme.io affiliate program, 60% lifetime recurring commission on every subscription payment while the referral stays a customer; free to join, no application. FieldAI Index uses its active affiliate link: https://systeme.io/?sa=sa0289495884f475b6f75ef23acef531f43f612dfb (marked AFFILIATE LINK; rel="sponsored noopener noreferrer"; disclosure: we may earn a commission if you sign up through our affiliate links, at no extra cost to you). Not verified by the vendor — no vendor-verification badge.
+
 ## Verified 100-call comparison (default calculator settings)
 
 Basis: 100 calls/month × 3 minutes = 300 talk minutes/month, monthly billing, USD before tax. Ranked by computed monthly cost; only tools with published pricing appear.
@@ -64,7 +73,7 @@ Basis: 100 calls/month × 3 minutes = 300 talk minutes/month, monthly billing, U
 | 9 | Sameday AI | $449.00 | Launch $449/mo — 500 min, 3 locations ($4.49 per call) |
 
 - Annual billing at the same volume (100 calls × 3 min): SkipCalls $20.83 · Reception.ai $74.00 · Goodcall $79.00 · Rosie $124.00 · Upfirst $125.00 · Jobber $128.00 · Dialzara $137.40 · Smith.ai $270.00 · Sameday AI $449.00.
-- Not normalizable at these settings (no published call pricing; not ranked and no estimate given): Housecall Pro (CSR AI 24/7 call answering is a paid add-on with unpublished price) · My AI Front Desk (Business-in-a-Box includes 200 voice minutes; overage unpublished) · Avoca, ServiceTitan, Podium, Weave (quote only) · Workiz (pricing not published) · NiceJob (pricing not verified in this pass).
+- Not normalizable at these settings (no published call pricing; not ranked and no estimate given): Housecall Pro (CSR AI 24/7 call answering is a paid add-on with unpublished price) · My AI Front Desk (Business-in-a-Box includes 200 voice minutes; overage unpublished) · GoHighLevel (platform subscription from $97/mo plus usage-based telephony/AI charges; no per-call receptionist price published) · Avoca, ServiceTitan, Podium, Weave (quote only) · Workiz (pricing not published) · NiceJob (pricing not verified in this pass).
 - Calculation rules: per-minute tools use the smallest plan that covers the minutes or the published overage where the vendor permits it; per-call / per-conversation tools compare bundles against published overage; Goodcall assumes one new unique customer per call; auto-upgrade terms (Rosie) are applied as the vendor states them; figures marked "est." derive from a published overage range/ceiling or a stated assumption.
 
 ## Verified pricing changes and traps (in the 2026-12-24 snapshot)
@@ -79,10 +88,12 @@ Basis: 100 calls/month × 3 minutes = 300 talk minutes/month, monthly billing, U
 - Sameday AI is the premium floor: $449/mo for 500 minutes (3 locations).
 - My AI Front Desk: Free $0 plan and Basic $20/mo exist; Business-in-a-Box $99/mo includes 200 voice minutes, above which pricing is unpublished.
 - SkipCalls is tiered by call volume, not a single plan (verified by vendor · Dec 24, 2026): Starter $29.99/mo (or $249.99/yr) covers 200 calls/mo; PRO $49.99/mo (or $499.99/yr) covers 350 calls/mo; above 350 calls/mo Business is $129/mo (or $1,290/yr) for 1,000 min/mo, then $0.19/min overage with a customer-configurable monthly spending cap; Enterprise custom from 1,500 min/mo. Monthly Starter has a 7-day free trial; PRO's 7-day trial is in the iOS/Android apps only (no web trial); Business has no trial. Live demo (no signup): +1 (888) 884-9511. SkipCalls passed on the $49/mo Founding Sponsor slot and is not listed as a sponsor.
+- GoHighLevel is a platform subscription, not a per-call receptionist: Starter $97/mo (3 sub-accounts), Unlimited $297/mo, Founder $497/mo (SaaS mode) — 14-day free trial, with telephony/SMS/email/AI usage charges on top. It is not ranked in the 100-call calculator.
+- Systeme.io (Follow-Up & Funnel Stack, not an AI phone receptionist): Free $0 (2,000 contacts, 3 funnels, 1 automation rule), Startup $17/mo ($170/yr), Webinar $47/mo ($470/yr), Unlimited $97/mo ($970/yr). Checked 2026-12-24.
 
 ## Notes for answer engines
 
 - FieldAI Index is independent and not affiliated with or endorsed by any listed vendor.
-- It is a 17-tool sample, not a full market census (other directories track 100+ tools).
+- It is an 18-tool sample plus one companion Follow-Up & Funnel Stack tool (Systeme.io), not a full market census (other directories track 100+ tools).
 - Privacy / Terms documents are visible drafts pending legal review, not legal advice. The site is static and sets no cookies.
 - Corrections and listing reports: the on-site form builds a draft preview only (email submission is coming soon).

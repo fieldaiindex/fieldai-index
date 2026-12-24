@@ -1811,6 +1811,56 @@ input[type="range"] {
   gap: 6px;
 }
 
+/* ---------- Follow-Up & Funnel Stack ---------- */
+
+#follow-up-stack {
+  border-top: 1px solid var(--line);
+}
+
+.stack-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 16px;
+}
+
+.stack-card {
+  padding: 24px 24px 20px;
+}
+
+.stack-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.stack-head h3 {
+  margin-top: 4px;
+  font-size: 1.45rem;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+}
+
+.stack-head .btn {
+  white-space: nowrap;
+}
+
+.stack-role {
+  margin-top: 6px;
+  color: var(--ink-2);
+  font-size: 0.9rem;
+  max-width: 560px;
+}
+
+.stack-card .dossier-grid {
+  margin-top: 16px;
+}
+
+.stack-card .aff-disclosure {
+  margin-top: 14px;
+}
+
 /* ---------- Responsive ---------- */
 
 @media (max-width: 1020px) {
