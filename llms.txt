@@ -5,6 +5,7 @@
 - Home: https://fieldaiindex.github.io/fieldai-index/
 - Sitemap: https://fieldaiindex.github.io/fieldai-index/sitemap.xml
 - Snapshot date: 2026-12-24 (KST). Per-tool price-checked dates are listed below.
+- Comparison pages published: 2026-12-25 (KST) — see "Comparison pages" below.
 - All prices are USD, before tax, as advertised on the vendor's public page at the price-checked date. Prices change often — confirm on the vendor's site before buying.
 - Affiliate disclosure: FieldAI Index is reader-supported. Some outbound vendor links are affiliate/sponsored links, and clearly-labeled Featured/Sponsored placements are sold. Compensation never changes price data, calculator totals or calculator order. Paid placements are capped (up to 3 Featured per category, 1 Category Sponsor). Disclosure: We may earn a commission if you sign up through our affiliate links, at no extra cost to you.
 
@@ -14,6 +15,14 @@
 - Starting price = lowest advertised monthly price, using the annual-billing monthly equivalent where offered (the annual option is noted).
 - A normalized 100-call cost calculator: monthly calls × average call duration (default 100 calls × 3 min = 300 minutes, monthly billing) puts per-minute, per-call, per-conversation, per-unique-customer and per-seat pricing on one basis. Only tools with published pricing are ranked.
 - Affiliate / partner program status is recorded per tool: Confirmed (11), Listed · rate unpublished (1: Sameday AI), Third-party reported (1: Dialzara), Marketplace certification (1: ServiceTitan), None found (3: Reception.ai, Avoca, Workiz), Ended · official 410 (1: My AI Front Desk).
+
+## Comparison pages (published 2026-12-25 KST)
+
+Three standalone, sourced comparison pages live under /compare/. They reuse the same price snapshot (2026-12-24 KST) unless a page states a later re-check date; they carry FTC affiliate disclosure near links and rel="sponsored noopener noreferrer" on affiliate links. Only SkipCalls carries a vendor-verification badge.
+
+- [SkipCalls vs Smith.ai (2026): AI receptionist pricing for contractors](https://fieldaiindex.github.io/fieldai-index/compare/skipcalls-vs-smith-ai.html) — SkipCalls Starter $29.99/mo (200 calls, any length; verified by vendor Dec 24, 2026) vs Smith.ai AI Receptionist Basic $50/mo (25 calls; re-checked 2026-12-25 on smith.ai/pricing/ai-receptionist). At 100 calls/month × 3 min: $29.99 vs $270 (150-call bundle); $212.50 if Smith.ai's 75-call tier takes 25 extra calls at $2.50. Smith.ai free AI plan closed to new signups Dec 3, 2026.
+- [Best AI receptionist for HVAC & plumbing contractors (2026)](https://fieldaiindex.github.io/fieldai-index/compare/best-ai-receptionist-hvac-plumbing.html) — the nine tools with published pricing ranked at 100 calls/month × 3 min, monthly billing: SkipCalls $29.99 · Goodcall $79.00 · Reception.ai $87.00 · Upfirst $129.95 · Dialzara $137.40 (est.) · Jobber $148.00 · Rosie $149.00 · Smith.ai $270.00 · Sameday AI $449.00. Housecall Pro, Workiz, My AI Front Desk, GoHighLevel and quote-only tools are listed as not ranked, never estimated. Includes Jobber AI Receptionist add-on ($99/mo, 100 conversations; Core from $49/mo monthly, $29/mo annual).
+- [GoHighLevel vs Systeme.io for home service businesses (2026)](https://fieldaiindex.github.io/fieldai-index/compare/gohighlevel-vs-systeme-io-home-services.html) — GoHighLevel Starter $97/mo (3 sub-accounts, unlimited contacts and users), Unlimited $297/mo, Founder $497/mo, 14-day trial, telephony/SMS/email/AI usage billed on top, AI Employee add-on $50/mo (Growth) or $97/mo (Unlimited) per sub-account; Systeme.io Free $0 (2,000 contacts, 3 funnels, 1 automation rule, 1 custom domain), Startup $17/mo ($170/yr), Webinar $47/mo ($470/yr), Unlimited $97/mo ($970/yr), unlimited email sends and 0% transaction fees. Neither is an AI phone receptionist; no vendor-verification badge on either.
 - Active affiliate links on the site (each marked “AFFILIATE LINK” and served with rel="sponsored noopener noreferrer"): SkipCalls (partner ID head594, $45 flat) · GoHighLevel (40% recurring) · Systeme.io (60% lifetime recurring).
 - Vendor-verified pricing: SkipCalls carries a “Verified by vendor · Dec 24, 2026” badge — its team confirmed the plans, trial terms, live demo number and active partner link by email on 2026-12-24 (01:57 KST). No other tool carries this badge.
 
